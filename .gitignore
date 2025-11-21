@@ -1,0 +1,45 @@
+# Python cache & compiled files
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# Virtual environments
+venv/
+.env/
+.venv/
+
+# Logs & temporary files
+*.log
+*.tmp
+
+# Model checkpoints and large binary files
+*.pt
+*.pth
+*.bin
+*.pkl
+
+# Datasets
+data/
+datasets/
+
+# Tokenizer cache
+tokenizer_cache/
+*.tiktoken
+
+# System / OS files
+.DS_Store
+Thumbs.db
+
+# VS Code settings
+.vscode/
+
+# Environment metadata
+*.pickle
+*.swp
+
+# Files generated during runs
+outputs/
